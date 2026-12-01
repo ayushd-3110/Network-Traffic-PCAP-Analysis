@@ -1,0 +1,2 @@
+alert http any any -> any any (msg:"TRAINING HTTP web review marker"; flow:established,to_server; http.uri; content:"/training-web-alert"; sid:1000001; rev:1;)
+alert http any any -> any any (msg:"TRAINING HTTP incident correlation marker"; flow:established,to_server; http.uri; content:"/training-incident-marker"; sid:1000002; rev:1;)

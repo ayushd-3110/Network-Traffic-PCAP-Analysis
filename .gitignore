@@ -1,0 +1,15 @@
+*.pcap
+*.pcapng
+*.cap
+*.log
+eve.json
+evidence/
+screenshots/
+
+# Include the six synthetic training captures at their project paths.
+!/01-HTTP Baseline and ICMP Traffic Investigation/Lab-01-HTTP-ICMP-Training.pcap
+!/02-TCP SYN Scan Detection/Lab-02-SYN-Patterns.pcap
+!/03- Suspicious DNS Traffic Investigation/Lab-03-DNS-Patterns.pcap
+!/04-HTTP Alert Triage/Lab-04-HTTP-Alert.pcap
+!/05-Suspected Beaconing Analysis/Lab-05-Periodic-Connections.pcap
+!/06-End-to-End Network Incident Triage/Lab-06-Incident-Correlation.pcap
